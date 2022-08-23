@@ -1,4 +1,4 @@
-### 计划 Schedule for this projects
+### 计划 Schedule for this project
 
  - [x] 增加中文序号支持
  - [ ] 增加更多的章节名称格式支持
